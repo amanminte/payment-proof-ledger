@@ -4,7 +4,9 @@
 **Authors:** Amanuel Mintesenot (CTC-1849-26) & Nahom Mekuria (CTC-6077-26) — 2-Person Engineering Team  
 **Context:** INSA Cybersecurity Summer Camp 2026 (Final Project Submission)  
 **Repository:** [https://github.com/amanminte/payment-proof-ledger](https://github.com/amanminte/payment-proof-ledger)  
-**Video Presentation:** [Watch 5-Minute Video Walkthrough](https://drive.google.com/file/d/1Bc3GrI_GD-QjcjXFtbzs-PhSwOnDMwsq/view?usp=sharing)  
+**Video Presentations:**  
+- **Amanuel Mintesenot (Team Leader):** [Watch Main 5-Minute Video Walkthrough](https://drive.google.com/file/d/1Bc3GrI_GD-QjcjXFtbzs-PhSwOnDMwsq/view?usp=sharing)  
+- **Nahom Mekuria (Engineering Teammate):** [Watch Technical Contributions Video](https://drive.google.com/file/d/1o_wXH5CkgOPrGqtcAGs8c7haBNKlQ3ZH/view?usp=sharing)  
 **Date:** October 2026  
 
 ---
