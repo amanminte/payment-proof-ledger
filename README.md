@@ -9,7 +9,7 @@
 | Requirement | Information |
 | :--- | :--- |
 | **1. GitHub Repository** | [https://github.com/amanminte/payment-proof-ledger](https://github.com/amanminte/payment-proof-ledger) |
-| **2. Video Presentations** | • **Amanuel Mintesenot (Team Leader & System Walkthrough):**<br>&nbsp;&nbsp;🎥 [Click Here to Watch Amanuel's 5-Minute Video Demo](https://drive.google.com/file/d/1Bc3GrI_GD-QjcjXFtbzs-PhSwOnDMwsq/view?usp=sharing)<br><br>• **Nahom Mekuria (Engineering Teammate & Technical Contributions):**<br>&nbsp;&nbsp;🎥 [Click Here to Watch Nahom's Video Demo](https://drive.google.com/file/d/1o_wXH5CkgOPrGqtcAGs8c7haBNKlQ3ZH/view?usp=sharing) *(Also in repo: [`docs/compressed_description_project.mp4`](docs/compressed_description_project.mp4))* |
+| **2. Video Presentations** | • **Amanuel Mintesenot (Team Leader & System Walkthrough):**<br>&nbsp;&nbsp;🎥 [Click Here to Watch Amanuel's 5-Minute Video Demo](https://drive.google.com/file/d/1Bc3GrI_GD-QjcjXFtbzs-PhSwOnDMwsq/view?usp=sharing)<br><br>• **Nahom Mekuria (Engineering Teammate & Technical Contributions):**<br>&nbsp;&nbsp;🎥 [Click Here to Watch Nahom's Video Demo](https://drive.google.com/file/d/1o_wXH5CkgOPrGqtcAGs8c7haBNKlQ3ZH/view?usp=sharing) |
 | **3. Project Name** | **Payment Proof & Sales Ledger (PPL)** |
 | **4. Team Information** | • **Amanuel Mintesenot** (Team Leader) &mdash; **CTC ID:** `CTC-1849-26`<br>• **Nahom Mekuria** (Engineering Teammate) &mdash; **CTC ID:** `CTC-6077-26` |
 
